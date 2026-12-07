@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "type": "java", "name": "Run ALL (Main)",      "request": "launch", "mainClass": "oop.Main" },
+    { "type": "java", "name": "1 Encapsulation",     "request": "launch", "mainClass": "oop.EncapsulationDemo" },
+    { "type": "java", "name": "2 Inheritance",       "request": "launch", "mainClass": "oop.InheritanceDemo" },
+    { "type": "java", "name": "3 Polymorphism",      "request": "launch", "mainClass": "oop.PolymorphismDemo" },
+    { "type": "java", "name": "4 Abstraction",       "request": "launch", "mainClass": "oop.AbstractionDemo" }
+  ]
+}
